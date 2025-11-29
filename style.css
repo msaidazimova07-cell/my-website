@@ -1,0 +1,24 @@
+.project{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-left: 50px;
+    margin-top: 50px;
+}
+h1{
+    color: blue;
+}
+span{
+    color: deeppink;
+}
+h2{
+    color: darkorange;
+}
+img {
+    width: 350px;
+}
+
+.moods{
+    display: flex;
+}
+.mood{
+    margin-left: 50px;
+}
